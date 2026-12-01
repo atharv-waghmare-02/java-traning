@@ -88,6 +88,7 @@ c1.showinfo()
 
 
 #
+"""
 class BankAccount:
     def _init__(self, account_number, balance):
         self. account number = account_number # Private
@@ -103,3 +104,4 @@ account = BankAccount("123456789", 5000)
 account.deposit (1000)
 print(account.get_balance())
 # 6000
+"""
